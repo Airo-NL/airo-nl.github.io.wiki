@@ -1,1 +1,5 @@
-Airo
+- [Airo](Home)
+- Explore
+    - [Gebruikersvoorwaarden](//aliconnect.nl/sdk/wiki/Explore-Legal-Terms-of-use)
+    - [Cookie beleid](//aliconnect.nl/sdk/wiki/Explore-Legal-Cookie-Policy)
+    - [Privacy beleid](//aliconnect.nl/sdk/wiki/Explore-Legal-Privacy-Policy)
